@@ -1,0 +1,16 @@
+<svg width="800" height="980" viewBox="0 0 800 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="980" rx="42" fill="url(#paint0_linear)"/>
+  <circle cx="626" cy="184" r="94" fill="#FFF2EA"/>
+  <rect x="110" y="146" width="580" height="688" rx="40" fill="#FFFDFB"/>
+  <path d="M222 704C260.667 598.667 320 546 400 546C480 546 539.333 598.667 578 704" stroke="#C68489" stroke-width="18" stroke-linecap="round"/>
+  <path d="M292 404C328 374.667 364 360 400 360C436 360 472 374.667 508 404" stroke="#F0C7C9" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="330" cy="302" r="18" fill="#F8D9D8"/>
+  <circle cx="470" cy="302" r="18" fill="#F2D9C6"/>
+  <text x="400" y="884" text-anchor="middle" fill="#7A6765" font-family="Georgia, serif" font-size="44">Seasonal</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="102" y1="84" x2="704" y2="910" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9F7"/>
+      <stop offset="1" stop-color="#F2E2DA"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="520" height="660" viewBox="0 0 520 660" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="660" rx="42" fill="url(#paint0_linear)"/>
+  <rect x="66" y="96" width="388" height="468" rx="32" fill="#FFFDFB"/>
+  <path d="M160 420C160 350.412 216.412 294 286 294H324C356.033 294 382 319.967 382 352V396C382 428.033 356.033 454 324 454H194C175.222 454 160 438.778 160 420Z" fill="#EAC8C1"/>
+  <path d="M214 228C247.588 228 274.5 255.132 274.5 288.5C274.5 321.868 247.588 349 214 349C180.412 349 153.5 321.868 153.5 288.5C153.5 255.132 180.412 228 214 228Z" fill="#F4DFD4"/>
+  <path d="M254 180C296 198.667 332.667 226.333 364 263" stroke="#C68489" stroke-width="14" stroke-linecap="round"/>
+  <text x="260" y="540" text-anchor="middle" fill="#7A6765" font-family="Georgia, serif" font-size="38">Soft Spa Mood</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="68" y1="62" x2="444" y2="612" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9F7"/>
+      <stop offset="1" stop-color="#EED9CC"/>
+    </linearGradient>
+  </defs>
+</svg>

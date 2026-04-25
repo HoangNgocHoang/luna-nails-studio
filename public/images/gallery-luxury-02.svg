@@ -1,0 +1,14 @@
+<svg width="800" height="980" viewBox="0 0 800 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="980" rx="42" fill="url(#paint0_linear)"/>
+  <rect x="110" y="146" width="580" height="688" rx="40" fill="#FFFDFB"/>
+  <path d="M224 704C268 590 326.667 534 400 534C473.333 534 532 590 576 704" stroke="#D5B98F" stroke-width="18" stroke-linecap="round"/>
+  <path d="M276 406C312 390 353.333 382 400 382C446.667 382 488 390 524 406" stroke="#E2C7A3" stroke-width="20" stroke-linecap="round"/>
+  <path d="M334 290C354.667 307.333 376.667 316 400 316C423.333 316 445.333 307.333 466 290" stroke="#C68489" stroke-width="14" stroke-linecap="round"/>
+  <text x="400" y="884" text-anchor="middle" fill="#7A6765" font-family="Georgia, serif" font-size="44">Luxury Glow</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="104" y1="84" x2="702" y2="910" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9F6"/>
+      <stop offset="1" stop-color="#ECDCC9"/>
+    </linearGradient>
+  </defs>
+</svg>

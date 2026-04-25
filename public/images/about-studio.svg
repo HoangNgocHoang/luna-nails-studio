@@ -1,0 +1,17 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" rx="56" fill="url(#paint0_linear)"/>
+  <rect x="82" y="116" width="736" height="668" rx="40" fill="#FFFDFB"/>
+  <rect x="140" y="188" width="620" height="256" rx="26" fill="#F7E8E1"/>
+  <rect x="184" y="510" width="224" height="184" rx="26" fill="#E8CFC4"/>
+  <rect x="436" y="510" width="280" height="184" rx="26" fill="#F2D9C6"/>
+  <circle cx="692" cy="222" r="70" fill="#FFF4EC"/>
+  <path d="M204 340H696" stroke="#D89FA1" stroke-width="18" stroke-linecap="round"/>
+  <path d="M228 384H652" stroke="#D5B98F" stroke-width="12" stroke-linecap="round"/>
+  <text x="450" y="760" text-anchor="middle" fill="#7A6765" font-family="Georgia, serif" font-size="48">Luna Studio Interior</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="90" y1="80" x2="788" y2="824" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7F2"/>
+      <stop offset="1" stop-color="#F1E1D8"/>
+    </linearGradient>
+  </defs>
+</svg>

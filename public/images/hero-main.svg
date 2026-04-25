@@ -1,0 +1,18 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1100" rx="56" fill="url(#paint0_linear)"/>
+  <circle cx="695" cy="188" r="126" fill="#F8E9E0"/>
+  <circle cx="230" cy="842" r="190" fill="#F2D9C6"/>
+  <rect x="120" y="166" width="660" height="760" rx="48" fill="#FFF9F7"/>
+  <rect x="190" y="254" width="520" height="430" rx="36" fill="#F8EEE9"/>
+  <rect x="244" y="308" width="412" height="322" rx="24" fill="#E7C7B9"/>
+  <path d="M332 780C389.333 724 445.333 696 500 696C554.667 696 607.333 724 658 780" stroke="#C68489" stroke-width="24" stroke-linecap="round"/>
+  <path d="M362 498C380 458 411.333 438 456 438C500.667 438 535.333 458 560 498" stroke="#FFF9F7" stroke-width="18" stroke-linecap="round"/>
+  <path d="M272 184C344.667 223.333 397.333 253 430 273" stroke="#D89FA1" stroke-width="14" stroke-linecap="round"/>
+  <text x="450" y="860" text-anchor="middle" fill="#7A6765" font-family="Georgia, serif" font-size="54">Elegant Nail Care</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="118" y1="70" x2="787" y2="1037" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8F4"/>
+      <stop offset="1" stop-color="#F4E4DB"/>
+    </linearGradient>
+  </defs>
+</svg>

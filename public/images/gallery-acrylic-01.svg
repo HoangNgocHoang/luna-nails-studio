@@ -1,0 +1,14 @@
+<svg width="800" height="980" viewBox="0 0 800 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="980" rx="42" fill="url(#paint0_linear)"/>
+  <rect x="110" y="144" width="580" height="692" rx="40" fill="#FFFDFB"/>
+  <path d="M204 704C246 590 310 522 396 522C482 522 546 590 588 704" stroke="#C68489" stroke-width="18" stroke-linecap="round"/>
+  <path d="M250 418C298 366 348 340 400 340C452 340 502 366 550 418" stroke="#F2D9C6" stroke-width="24" stroke-linecap="round"/>
+  <rect x="336" y="262" width="128" height="38" rx="19" fill="#F5E8E1"/>
+  <text x="400" y="884" text-anchor="middle" fill="#7A6765" font-family="Georgia, serif" font-size="44">Acrylic</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="114" y1="80" x2="716" y2="912" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8F5"/>
+      <stop offset="1" stop-color="#EFD8D2"/>
+    </linearGradient>
+  </defs>
+</svg>
